@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ibuildpro": {
+      "type": "http",
+      "url": "https://mcp.ibuildpro.ai/mcp"
+    }
+  }
+}
